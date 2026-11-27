@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Gebautes App-Bundle & temporäre Icon-Artefakte
+DockDog.app/
+.iconbuild/
+.icon-preview.png
+*.dSYM/
+*.dSYM.zip
+
+# Swift Package Manager & Compiler Build-Ordner
+.build/
+.swiftpm/
+build/
+DerivedData/
+
+# Xcode / Editor Benutzerdaten
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.vscode/
+.idea/
